@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore two web development projects by Blamo Watkins: Watkins Bros Detailing and Copper City Makerspace.">
+  <meta name="description" content="Explore Blamo Watkins’s web design projects, including an accessible youth soccer capstone, a detailing site, and a makerspace course build.">
   <meta name="theme-color" content="#211b30">
   <title>Projects | Blamo Watkins</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -29,12 +29,35 @@
     <header class="page-intro">
       <div class="shell">
         <h1>Projects</h1>
-        <p class="lede">Two coursework builds that show how I organize information, design responsive layouts, and make it easier for visitors to find what they need.</p>
+        <p class="lede">Selected work in responsive design and front-end development. Each project explains the problem, my contribution, and what visitors can try.</p>
       </div>
     </header>
 
     <section class="section case-section" aria-label="Project case studies">
       <div class="shell case-list">
+        <article class="case-study" id="soccer" aria-labelledby="soccer-title">
+          <figure class="project-visual soccer-visual">
+            <img src="assets/soccer-capstone.webp" alt="The capstone About page shows an illustrated soccer field with players and spectators." width="672" height="549">
+            <figcaption>About page from the GIT 337 capstone. The field illustration was made with AI assistance; see the source repository for credits.</figcaption>
+          </figure>
+          <div class="case-copy">
+            <p class="eyebrow">ASU capstone · GIT 337</p>
+            <h2 id="soccer-title">Youth Soccer Training and Development</h2>
+            <p>Parents and guardians of U8–U15 players needed an easy way to compare programs and see what registration would involve.</p>
+            <h3>Design and implementation</h3>
+            <p>I brought four course pages together with a shared palette, typography, and navigation. I used row and column headings in the training table so families could compare age groups, and built a keyboard-friendly menu for smaller screens. Registration is a classroom prototype and does not take real sign-ups.</p>
+            <h3>Testing and refinement</h3>
+            <p>I checked the site at 320 CSS pixels and 200% zoom in Chrome and Edge. I fixed missing navigation, replaced unrelated fields in the registration form, and removed broken links. I then retested all three fixes.</p>
+            <ul class="tag-list" aria-label="Skills used in the soccer training capstone">
+              <li>Semantic HTML</li><li>Responsive CSS</li><li>JavaScript</li><li>Accessibility testing</li>
+            </ul>
+            <div class="actions">
+              <a class="button button-primary" href="https://blamowatkins.github.io/GIT337-Capstone-New/">Open soccer capstone</a>
+              <a class="button button-secondary" href="https://github.com/blamowatkins/GIT337-Capstone-New">View capstone source</a>
+            </div>
+          </div>
+        </article>
+
         <article class="case-study" id="detailing" aria-labelledby="detailing-title">
           <div class="project-visual detailing-visual">
             <img src="assets/detailing.webp" alt="Watkins Bros Detailing homepage with booking buttons over a photo of cars in a driveway." width="1152" height="760">
