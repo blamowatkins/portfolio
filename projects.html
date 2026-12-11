@@ -30,6 +30,13 @@
       <div class="shell">
         <h1>Projects</h1>
         <p class="lede">Selected work in responsive web design, front-end development, and editorial design. Each project explains the problem, my contribution, and what visitors can try.</p>
+        <nav class="actions" aria-label="Jump to a project">
+          <a class="button button-secondary" href="#detailing">Website makeover</a>
+          <a class="button button-secondary" href="#soccer">Soccer capstone</a>
+          <a class="button button-secondary" href="#editorial">InDesign manifesto</a>
+          <a class="button button-secondary" href="#quote-form">Estimate form</a>
+          <a class="button button-secondary" href="#makerspace">Makerspace</a>
+        </nav>
       </div>
     </header>
 
@@ -113,6 +120,29 @@
             </ul>
             <div class="actions">
               <a class="button button-primary" href="assets/editorial-manifesto.webp">Enlarge the cover and spread</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-study" id="quote-form" aria-labelledby="quote-form-title">
+          <figure class="project-visual soccer-visual">
+            <img src="assets/quote-form-evidence.webp" alt="Chrome blocks a four-digit ZIP code and points to the field that needs correction." width="1000" height="729" loading="lazy">
+            <figcaption>Browser validation test with fictional details: a ZIP code needs five digits.</figcaption>
+          </figure>
+          <div class="case-copy">
+            <p class="eyebrow">ASU web coding · Form design</p>
+            <h2 id="quote-form-title">Mobile Detailing Estimate Form</h2>
+            <p>A one-vehicle quote prototype for Watkins Bros Detailing. It separates required details from optional extras so visitors know what they need to finish.</p>
+            <h3>How the form handles mistakes</h3>
+            <p>Grouped service choices, visible focus, and instructions next to the fields help people complete it. The browser rejects short ZIP codes and malformed emails without sending a request.</p>
+            <h3>What the tests showed</h3>
+            <p>Keyboard-only testing reached submission, and the form preserved the leading zero in <code>01234</code>. The test record also checks the layout at 320 pixels and 200% zoom.</p>
+            <ul class="tag-list" aria-label="Quote form skills">
+              <li>Form design</li><li>Input validation</li><li>Keyboard testing</li>
+            </ul>
+            <div class="actions">
+              <a class="button button-primary" href="https://blamowatkins.github.io/GIT337-Watkins-Detailing-Redo/">Try the class prototype</a>
+              <a class="button button-secondary" href="https://github.com/blamowatkins/GIT337-Watkins-Detailing-Redo/blob/main/f6-test-record.md">Read the test record</a>
             </div>
           </div>
         </article>
