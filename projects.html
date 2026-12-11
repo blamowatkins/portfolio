@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Blamo Watkins’s web design projects, including an accessible youth soccer capstone, a detailing site, and a makerspace course build.">
+  <meta name="description" content="Explore Blamo Watkins’s web design projects, including a detailing homepage redesign, an accessible youth soccer capstone, and an InDesign editorial sample.">
   <meta name="theme-color" content="#211b30">
   <title>Projects | Blamo Watkins</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -29,12 +29,51 @@
     <header class="page-intro">
       <div class="shell">
         <h1>Projects</h1>
-        <p class="lede">Selected work in responsive design and front-end development. Each project explains the problem, my contribution, and what visitors can try.</p>
+        <p class="lede">Selected work in responsive web design, front-end development, and editorial design. Each project explains the problem, my contribution, and what visitors can try.</p>
       </div>
     </header>
 
     <section class="section case-section" aria-label="Project case studies">
       <div class="shell case-list">
+        <article class="case-study makeover-study" id="detailing" aria-labelledby="detailing-title">
+          <header class="makeover-intro">
+            <p class="eyebrow">Featured case study · Watkins Bros Detailing</p>
+            <h2 id="detailing-title">The $0 Website Makeover</h2>
+            <p class="lede">Could a first-time customer see what a detail costs, trust the work, and find booking without scrolling? The original page offered four choices up front, but pricing and actual detailing results were farther down.</p>
+            <ul class="tag-list" aria-label="Project context">
+              <li>Responsive HTML &amp; CSS</li><li>AI-assisted prototype</li><li>Existing business assets</li>
+            </ul>
+          </header>
+          <div class="makeover-comparison" aria-label="Desktop homepage before and after">
+            <figure>
+              <figcaption><strong>01 / Before</strong> · Original homepage</figcaption>
+              <a href="assets/detailing-redesign-before.webp" aria-label="Enlarge original homepage screenshot"><img src="assets/detailing-redesign-before.webp" alt="Original homepage with a driveway photo, four hero buttons, and no prices on the first screen." width="1080" height="570"></a>
+            </figure>
+            <figure>
+              <figcaption><strong>02 / After</strong> · Redesign concept</figcaption>
+              <a href="assets/detailing-redesign-after.webp" aria-label="Enlarge redesigned homepage screenshot"><img src="assets/detailing-redesign-after.webp" alt="Redesigned homepage with one primary booking button, prices from $130, and side-by-side interior detailing photos." width="1080" height="570"></a>
+            </figure>
+          </div>
+          <div class="makeover-notes">
+            <section>
+              <h3>What changed</h3>
+              <p>The redesign gives <strong>Book a detail</strong> priority, keeps a secondary packages link, and moves standard-car starting prices into the opening screen. Actual before-and-after photos replace the decorative hero image.</p>
+            </section>
+            <section>
+              <h3>What was tested</h3>
+              <p>The prototype was checked at 320, 390, 768, and 1,440 pixels for horizontal overflow, keyboard access to the main content, section links, and the existing quote estimate. No booking or payment was made.</p>
+            </section>
+            <section>
+              <h3>What I’d measure next</h3>
+              <p>After launch, compare booking-button clicks and completed inquiries. This is a portfolio concept, not a live redesign, so there are no conversion results yet.</p>
+            </section>
+          </div>
+          <div class="makeover-links actions">
+            <a class="button button-primary" href="assets/detailing-portfolio-comparison.webp">View desktop &amp; mobile comparison</a>
+            <a class="button button-secondary" href="https://watkinsbrodetailing.github.io/">See the original business site</a>
+          </div>
+        </article>
+
         <article class="case-study" id="soccer" aria-labelledby="soccer-title">
           <figure class="project-visual soccer-visual">
             <img src="assets/soccer-capstone.webp" alt="The capstone About page shows an illustrated soccer field with players and spectators." width="672" height="549">
@@ -58,24 +97,22 @@
           </div>
         </article>
 
-        <article class="case-study" id="detailing" aria-labelledby="detailing-title">
-          <div class="project-visual detailing-visual">
-            <img src="assets/detailing.webp" alt="Watkins Bros Detailing homepage with booking buttons over a photo of cars in a driveway." width="1152" height="760">
-          </div>
+        <article class="case-study" id="editorial" aria-labelledby="editorial-title">
+          <figure class="project-visual editorial-visual">
+            <img src="assets/editorial-manifesto.webp" alt="Black, white, and red manifesto cover beside a two-page spread about attention and privacy." width="1100" height="650" loading="lazy">
+            <figcaption>Cover and selected spread from the finished InDesign export.</figcaption>
+          </figure>
           <div class="case-copy">
-            <p class="eyebrow">Service website</p>
-            <h2 id="detailing-title">Watkins Bros Detailing</h2>
-            <p>I built a site for a mobile auto detailing business so visitors could compare interior, exterior, and full-detail packages and find the booking request form.</p>
-            <h3>What I built</h3>
-            <p>I organized service prices around the packages, added a before-and-after gallery, and grouped the content into sections visitors can reach from the main navigation.</p>
-            <ul class="tag-list" aria-label="Skills used for Watkins Bros Detailing">
-              <li>Semantic HTML</li>
-              <li>Responsive CSS</li>
-              <li>Form markup</li>
+            <p class="eyebrow">ASU digital publishing · GIT 303</p>
+            <h2 id="editorial-title">Technology Should Serve People</h2>
+            <p>An editorial manifesto about how technology can support people without taking over their attention or collecting unnecessary personal data.</p>
+            <h3>Design decisions</h3>
+            <p>The cover uses a bold headline and repeated lettering. Inside, red highlights the key phrases while the black-and-white spreads separate arguments about attention, privacy, and design responsibility.</p>
+            <ul class="tag-list" aria-label="Editorial design skills">
+              <li>Adobe InDesign</li><li>Typography</li><li>Multi-page layout</li>
             </ul>
             <div class="actions">
-              <a class="button button-primary" href="https://blamowatkins.github.io/WATKINS-4-build/" aria-label="Visit live site for Watkins Bros Detailing">Visit live site</a>
-              <a class="button button-secondary" href="https://github.com/blamowatkins/WATKINS-4-build" aria-label="View source for Watkins Bros Detailing">View source</a>
+              <a class="button button-primary" href="assets/editorial-manifesto.webp">Enlarge the cover and spread</a>
             </div>
           </div>
         </article>
