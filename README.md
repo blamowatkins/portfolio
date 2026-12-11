@@ -14,7 +14,8 @@ My portfolio presents selected projects from Arizona State University and highli
 ## Featured projects
 
 - **Youth Soccer Training and Development.** An accessible four-page GIT 337 capstone with a program comparison and sample registration. [Live site](https://blamowatkins.github.io/GIT337-Capstone-New/) · [Source](https://github.com/blamowatkins/GIT337-Capstone-New)
-- **Watkins Bros Detailing.** A responsive mobile auto detailing site with service pricing, before-and-after photos, and a booking request form. [Live site](https://blamowatkins.github.io/WATKINS-4-build/) · [Source](https://github.com/blamowatkins/WATKINS-4-build)
+- **Watkins Bros Detailing.** A homepage redesign concept that makes starting prices, real detailing results, and booking easier to find. [Case study](https://blamowatkins.github.io/portfolio/projects.html#detailing)
+- **Technology Should Serve People.** An InDesign cover and interior spread showing typography and editorial layout. [Case study](https://blamowatkins.github.io/portfolio/projects.html#editorial)
 - **Copper City Makerspace.** A multi-page course code-along about workshops, tools, and membership. I organized and linked the pages using a shared course stylesheet by Christina Carrasquilla. [Live site](https://blamowatkins.github.io/5-Code-Along/) · [Source](https://github.com/blamowatkins/5-Code-Along)
 
 ## Built with
